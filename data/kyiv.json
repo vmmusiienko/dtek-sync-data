@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv",
-  "lastUpdated": "2026-11-29T10:30:05.929Z",
+  "lastUpdated": "2026-11-29T19:18:35.419Z",
   "fact": {
     "data": {
       "1795903200": {
@@ -13994,8 +13994,8 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-11-29T10:30:05.929Z",
-    "attempt": 257
+    "at": "2026-11-29T19:18:35.419Z",
+    "attempt": 258
   },
   "meta": {
     "schemaVersion": "1.0.0",
@@ -14005,15 +14005,15 @@
   "scheduleAvailability": {
     "status": "available",
     "reason": null,
-    "checkedAt": "2026-11-29T10:30:05.957Z",
+    "checkedAt": "2026-11-29T19:18:35.462Z",
     "usingPrevious": false,
-    "lastSuccessfulFetchAt": "2026-11-29T10:30:05.929Z",
+    "lastSuccessfulFetchAt": "2026-11-29T19:18:35.419Z",
     "sourceUpdate": "28.11.2026 23:47"
   },
   "regionalNotice": {
     "status": "available",
     "text": "Шановні клієнти! За наказом НЕК Укренерго 29.11 діють стабілізаційні відключення електроенергії. Будь ласка, розумно споживайте електроенергію — це допоможе зменшити навантаження на мережу та уникнути екстрених відключень.",
-    "checkedAt": "2026-11-29T10:30:01.228Z",
+    "checkedAt": "2026-11-29T19:18:30.622Z",
     "sourceUrl": "https://www.dtek-kem.com.ua/ua/shutdowns",
     "emergency": {
       "status": "not_reported",
