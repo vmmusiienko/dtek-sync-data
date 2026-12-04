@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv-region",
-  "lastUpdated": "2026-12-04T09:45:33.392Z",
+  "lastUpdated": "2026-12-04T19:09:53.065Z",
   "fact": {
     "data": {
       "1796335200": {
@@ -22,8 +22,8 @@
           "15": "first",
           "16": "yes",
           "17": "yes",
-          "18": "second",
-          "19": "no",
+          "18": "yes",
+          "19": "yes",
           "20": "no",
           "21": "no",
           "22": "no",
@@ -99,8 +99,8 @@
           "14": "yes",
           "15": "yes",
           "16": "yes",
-          "17": "second",
-          "18": "no",
+          "17": "yes",
+          "18": "second",
           "19": "no",
           "20": "no",
           "21": "no",
@@ -124,8 +124,8 @@
           "13": "no",
           "14": "no",
           "15": "no",
-          "16": "no",
-          "17": "no",
+          "16": "first",
+          "17": "yes",
           "18": "yes",
           "19": "yes",
           "20": "yes",
@@ -232,7 +232,7 @@
           "17": "no",
           "18": "no",
           "19": "no",
-          "20": "no",
+          "20": "first",
           "21": "yes",
           "22": "yes",
           "23": "yes",
@@ -253,7 +253,7 @@
           "12": "yes",
           "13": "yes",
           "14": "yes",
-          "15": "no",
+          "15": "yes",
           "16": "no",
           "17": "no",
           "18": "no",
@@ -304,7 +304,7 @@
           "11": "yes",
           "12": "yes",
           "13": "yes",
-          "14": "no",
+          "14": "yes",
           "15": "no",
           "16": "no",
           "17": "no",
@@ -318,7 +318,7 @@
         }
       }
     },
-    "update": "04.12.2026 07:48",
+    "update": "04.12.2026 18:29",
     "today": 1796335200
   },
   "preset": {
@@ -2695,33 +2695,33 @@
         }
       }
     },
-    "updateFact": "04.12.2026 07:48"
+    "updateFact": "04.12.2026 18:29"
   },
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-04T09:45:33.392Z",
-    "attempt": 265
+    "at": "2026-12-04T19:09:53.065Z",
+    "attempt": 266
   },
   "meta": {
     "schemaVersion": "1.0.0",
-    "contentHash": "6dbe8bf77aec3d2b441556ee4cd60130386ebe6d1c15434a14f5243cc91200f1"
+    "contentHash": "3d53e21b1659934431a58eee44a771461db2e01aa334938a321e560a69ee5fd2"
   },
   "regionAffiliation": null,
   "scheduleAvailability": {
     "status": "available",
     "reason": null,
-    "checkedAt": "2026-12-04T09:45:33.450Z",
+    "checkedAt": "2026-12-04T19:09:53.143Z",
     "usingPrevious": false,
-    "lastSuccessfulFetchAt": "2026-12-04T09:45:33.392Z",
-    "sourceUpdate": "04.12.2026 07:48"
+    "lastSuccessfulFetchAt": "2026-12-04T19:09:53.065Z",
+    "sourceUpdate": "04.12.2026 18:29"
   },
   "regionalNotice": {
     "status": "available",
     "text": "Шановні клієнти! За наказом НЕК Укренерго 04.12 діють стабілізаційні відключення електроенергії. Будь ласка, розумно споживайте електроенергію — це допоможе зменшити навантаження на мережу та уникнути екстрених відключень.",
-    "checkedAt": "2026-12-04T09:45:33.291Z",
+    "checkedAt": "2026-12-04T19:09:52.942Z",
     "sourceUrl": "https://www.dtek-krem.com.ua/ua/shutdowns",
     "emergency": {
       "status": "not_reported",
