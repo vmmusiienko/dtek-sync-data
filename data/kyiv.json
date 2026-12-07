@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv",
-  "lastUpdated": "2026-12-07T01:54:20.055Z",
+  "lastUpdated": "2026-12-07T11:39:25.951Z",
   "fact": {
     "data": {
       "1796594400": {
@@ -13994,8 +13994,8 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-07T01:54:20.054Z",
-    "attempt": 273
+    "at": "2026-12-07T11:39:25.951Z",
+    "attempt": 274
   },
   "meta": {
     "schemaVersion": "1.0.0",
@@ -14005,15 +14005,15 @@
   "scheduleAvailability": {
     "status": "available",
     "reason": null,
-    "checkedAt": "2026-12-07T01:54:20.089Z",
+    "checkedAt": "2026-12-07T11:39:25.987Z",
     "usingPrevious": false,
-    "lastSuccessfulFetchAt": "2026-12-07T01:54:20.055Z",
+    "lastSuccessfulFetchAt": "2026-12-07T11:39:25.951Z",
     "sourceUpdate": "06.12.2026 23:45"
   },
   "regionalNotice": {
     "status": "available",
     "text": "Шановні клієнти! За наказом НЕК Укренерго сьогодні діють стабілізаційні відключення електроенергії. Індивідуальні графіки за адресою доступні на сайті.",
-    "checkedAt": "2026-12-07T01:54:14.150Z",
+    "checkedAt": "2026-12-07T11:39:19.352Z",
     "sourceUrl": "https://www.dtek-kem.com.ua/ua/shutdowns",
     "emergency": {
       "status": "not_reported",
