@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv-region",
-  "lastUpdated": "2026-12-10T04:12:57.461Z",
+  "lastUpdated": "2026-12-10T19:46:02.087Z",
   "fact": {
     "data": {
       "1796853600": {
@@ -2702,8 +2702,8 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-10T04:12:57.461Z",
-    "attempt": 279
+    "at": "2026-12-10T19:46:02.087Z",
+    "attempt": 280
   },
   "meta": {
     "schemaVersion": "1.0.0",
@@ -2713,15 +2713,15 @@
   "scheduleAvailability": {
     "status": "available",
     "reason": null,
-    "checkedAt": "2026-12-10T04:12:57.513Z",
+    "checkedAt": "2026-12-10T19:46:02.159Z",
     "usingPrevious": false,
-    "lastSuccessfulFetchAt": "2026-12-10T04:12:57.461Z",
+    "lastSuccessfulFetchAt": "2026-12-10T19:46:02.087Z",
     "sourceUpdate": "10.12.2026 03:09"
   },
   "regionalNotice": {
     "status": "available",
     "text": "Шановні клієнти! За наказом НЕК Укренерго 10.12 діють стабілізаційні відключення електроенергії. Будь ласка, розумно споживайте електроенергію — це допоможе зменшити навантаження на мережу та уникнути екстрених відключень.",
-    "checkedAt": "2026-12-10T04:12:57.370Z",
+    "checkedAt": "2026-12-10T19:46:01.965Z",
     "sourceUrl": "https://www.dtek-krem.com.ua/ua/shutdowns",
     "emergency": {
       "status": "not_reported",

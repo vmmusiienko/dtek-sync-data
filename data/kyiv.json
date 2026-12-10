@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv",
-  "lastUpdated": "2026-12-10T04:12:57.488Z",
+  "lastUpdated": "2026-12-10T19:46:02.122Z",
   "fact": {
     "data": {
       "1796853600": {
@@ -13994,8 +13994,8 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-10T04:12:57.488Z",
-    "attempt": 279
+    "at": "2026-12-10T19:46:02.122Z",
+    "attempt": 280
   },
   "meta": {
     "schemaVersion": "1.0.0",
@@ -14005,20 +14005,22 @@
   "scheduleAvailability": {
     "status": "available",
     "reason": null,
-    "checkedAt": "2026-12-10T04:12:57.513Z",
+    "checkedAt": "2026-12-10T19:46:02.159Z",
     "usingPrevious": false,
-    "lastSuccessfulFetchAt": "2026-12-10T04:12:57.488Z",
+    "lastSuccessfulFetchAt": "2026-12-10T19:46:02.122Z",
     "sourceUpdate": "09.12.2026 21:38"
   },
   "regionalNotice": {
     "status": "available",
-    "text": "Шановні клієнти! За наказом НЕК Укренерго сьогодні діють стабілізаційні відключення електроенергії. Індивідуальні графіки за адресою доступні на сайті.",
-    "checkedAt": "2026-12-10T04:12:53.398Z",
+    "text": "Шановні клієнти! ​За наказом НЕК Укренерго сьогодні діють стабілізаційні відключення електроенергії. Через аварію в мережі знеструмлений частково Деснянський район. Тут графіки не діють.",
+    "checkedAt": "2026-12-10T19:45:57.831Z",
     "sourceUrl": "https://www.dtek-kem.com.ua/ua/shutdowns",
     "emergency": {
-      "status": "not_reported",
-      "scope": "unspecified",
-      "evidence": []
+      "status": "reported",
+      "scope": "local",
+      "evidence": [
+        "Через аварію в мережі знеструмлений частково Деснянський район"
+      ]
     }
   },
   "addressOutages": []
