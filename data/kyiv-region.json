@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv-region",
-  "lastUpdated": "2026-12-16T06:36:03.338Z",
+  "lastUpdated": "2026-12-16T17:59:54.806Z",
   "fact": {
     "data": {
       "1797372000": {
@@ -51,7 +51,7 @@
           "18": "no",
           "19": "no",
           "20": "no",
-          "21": "no",
+          "21": "yes",
           "22": "yes",
           "23": "yes",
           "24": "yes"
@@ -75,9 +75,9 @@
           "16": "no",
           "17": "no",
           "18": "no",
-          "19": "first",
-          "20": "yes",
-          "21": "yes",
+          "19": "no",
+          "20": "no",
+          "21": "no",
           "22": "yes",
           "23": "yes",
           "24": "yes"
@@ -124,7 +124,7 @@
           "13": "yes",
           "14": "yes",
           "15": "yes",
-          "16": "yes",
+          "16": "no",
           "17": "no",
           "18": "no",
           "19": "no",
@@ -151,7 +151,7 @@
           "14": "first",
           "15": "yes",
           "16": "yes",
-          "17": "yes",
+          "17": "second",
           "18": "no",
           "19": "no",
           "20": "no",
@@ -183,8 +183,8 @@
           "20": "no",
           "21": "no",
           "22": "no",
-          "23": "yes",
-          "24": "yes"
+          "23": "no",
+          "24": "no"
         },
         "GPV4.2": {
           "1": "yes",
@@ -204,13 +204,13 @@
           "15": "first",
           "16": "yes",
           "17": "yes",
-          "18": "yes",
+          "18": "no",
           "19": "no",
           "20": "no",
           "21": "no",
           "22": "no",
-          "23": "yes",
-          "24": "yes"
+          "23": "no",
+          "24": "no"
         },
         "GPV5.1": {
           "1": "no",
@@ -229,12 +229,12 @@
           "14": "no",
           "15": "no",
           "16": "no",
-          "17": "first",
+          "17": "no",
           "18": "yes",
           "19": "yes",
           "20": "yes",
-          "21": "yes",
-          "22": "second",
+          "21": "no",
+          "22": "no",
           "23": "no",
           "24": "no"
         },
@@ -259,7 +259,7 @@
           "18": "yes",
           "19": "yes",
           "20": "yes",
-          "21": "second",
+          "21": "no",
           "22": "no",
           "23": "no",
           "24": "no"
@@ -311,14 +311,14 @@
           "18": "first",
           "19": "yes",
           "20": "yes",
-          "21": "yes",
-          "22": "second",
+          "21": "second",
+          "22": "no",
           "23": "no",
           "24": "no"
         }
       }
     },
-    "update": "16.12.2026 07:56",
+    "update": "16.12.2026 19:37",
     "today": 1797372000
   },
   "preset": {
@@ -2695,33 +2695,33 @@
         }
       }
     },
-    "updateFact": "16.12.2026 07:56"
+    "updateFact": "16.12.2026 19:37"
   },
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-16T06:36:03.338Z",
-    "attempt": 288
+    "at": "2026-12-16T17:59:54.806Z",
+    "attempt": 289
   },
   "meta": {
     "schemaVersion": "1.0.0",
-    "contentHash": "a54afd46766527ed605b47e13dfc74ca8982d9a60124f50e6964f7929cce9793"
+    "contentHash": "c4577ac2bbc8edfe3fab65df318af33dc22f76419d46d07a89f1ff0a3ae51994"
   },
   "regionAffiliation": null,
   "scheduleAvailability": {
     "status": "available",
     "reason": null,
-    "checkedAt": "2026-12-16T06:36:03.422Z",
+    "checkedAt": "2026-12-16T17:59:54.881Z",
     "usingPrevious": false,
-    "lastSuccessfulFetchAt": "2026-12-16T06:36:03.338Z",
-    "sourceUpdate": "16.12.2026 07:56"
+    "lastSuccessfulFetchAt": "2026-12-16T17:59:54.806Z",
+    "sourceUpdate": "16.12.2026 19:37"
   },
   "regionalNotice": {
     "status": "available",
     "text": "Шановні клієнти! За наказом НЕК Укренерго 16.12 діють стабілізаційні відключення електроенергії. В частині Бучанського району застосовуються екстрені відключення.",
-    "checkedAt": "2026-12-16T06:36:03.201Z",
+    "checkedAt": "2026-12-16T17:59:54.682Z",
     "sourceUrl": "https://www.dtek-krem.com.ua/ua/shutdowns",
     "emergency": {
       "status": "reported",
