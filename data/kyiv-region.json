@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv-region",
-  "lastUpdated": "2026-12-17T13:13:27.320Z",
+  "lastUpdated": "2026-12-17T18:29:15.124Z",
   "fact": {
     "data": {
       "1797458400": {
@@ -21,8 +21,8 @@
           "14": "no",
           "15": "no",
           "16": "no",
-          "17": "no",
-          "18": "no",
+          "17": "first",
+          "18": "yes",
           "19": "yes",
           "20": "yes",
           "21": "yes",
@@ -52,7 +52,7 @@
           "19": "yes",
           "20": "yes",
           "21": "yes",
-          "22": "no",
+          "22": "yes",
           "23": "no",
           "24": "no"
         },
@@ -103,7 +103,7 @@
           "18": "yes",
           "19": "yes",
           "20": "yes",
-          "21": "no",
+          "21": "second",
           "22": "no",
           "23": "no",
           "24": "no"
@@ -154,8 +154,8 @@
           "17": "no",
           "18": "no",
           "19": "no",
-          "20": "no",
-          "21": "first",
+          "20": "first",
+          "21": "yes",
           "22": "yes",
           "23": "yes",
           "24": "second"
@@ -182,7 +182,7 @@
           "19": "no",
           "20": "no",
           "21": "no",
-          "22": "first",
+          "22": "yes",
           "23": "yes",
           "24": "yes"
         },
@@ -230,8 +230,8 @@
           "15": "first",
           "16": "yes",
           "17": "yes",
-          "18": "second",
-          "19": "no",
+          "18": "yes",
+          "19": "yes",
           "20": "no",
           "21": "no",
           "22": "no",
@@ -287,8 +287,8 @@
           "20": "no",
           "21": "no",
           "22": "no",
-          "23": "no",
-          "24": "no"
+          "23": "first",
+          "24": "yes"
         },
         "GPV6.2": {
           "1": "yes",
@@ -318,7 +318,7 @@
         }
       }
     },
-    "update": "17.12.2026 10:37",
+    "update": "17.12.2026 18:58",
     "today": 1797458400
   },
   "preset": {
@@ -2695,40 +2695,38 @@
         }
       }
     },
-    "updateFact": "17.12.2026 10:37"
+    "updateFact": "17.12.2026 18:58"
   },
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-17T13:13:27.319Z",
-    "attempt": 292
+    "at": "2026-12-17T18:29:15.124Z",
+    "attempt": 293
   },
   "meta": {
     "schemaVersion": "1.0.0",
-    "contentHash": "1e45551e7b312c0d54c8414e277e364efd73befcafa9f26c0cbc3ea3681b9fdd"
+    "contentHash": "eb1b5d5d9e97287f9b1110b729694e6a52d1ea837d7e400485fac8681a0209cc"
   },
   "regionAffiliation": null,
   "scheduleAvailability": {
     "status": "available",
     "reason": null,
-    "checkedAt": "2026-12-17T13:13:27.379Z",
+    "checkedAt": "2026-12-17T18:29:15.202Z",
     "usingPrevious": false,
-    "lastSuccessfulFetchAt": "2026-12-17T13:13:27.320Z",
-    "sourceUpdate": "17.12.2026 10:37"
+    "lastSuccessfulFetchAt": "2026-12-17T18:29:15.124Z",
+    "sourceUpdate": "17.12.2026 18:58"
   },
   "regionalNotice": {
     "status": "available",
-    "text": "Шановні клієнти! За наказом НЕК Укренерго 17.12 діють стабілізаційні відключення електроенергії. В частині Бучанського району застосовуються екстрені відключення.",
-    "checkedAt": "2026-12-17T13:13:27.224Z",
+    "text": "Шановні клієнти! Ми проводимо технічні роботи, деякі сервіси тимчасово недоступні. Повідомляйте про відсутність світла в чат-боті Viber або Telegram",
+    "checkedAt": "2026-12-17T18:29:14.998Z",
     "sourceUrl": "https://www.dtek-krem.com.ua/ua/shutdowns",
     "emergency": {
-      "status": "reported",
-      "scope": "local",
-      "evidence": [
-        "В частині Бучанського району застосовуються екстрені відключення"
-      ]
+      "status": "not_reported",
+      "scope": "unspecified",
+      "evidence": []
     }
   },
   "addressOutages": []
