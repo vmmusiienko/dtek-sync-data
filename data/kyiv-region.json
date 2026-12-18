@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv-region",
-  "lastUpdated": "2026-12-18T09:42:29.936Z",
+  "lastUpdated": "2026-12-18T16:17:53.596Z",
   "fact": {
     "data": {
       "1797544800": {
@@ -27,7 +27,7 @@
           "20": "no",
           "21": "no",
           "22": "no",
-          "23": "no",
+          "23": "first",
           "24": "yes"
         },
         "GPV1.2": {
@@ -69,12 +69,12 @@
           "10": "no",
           "11": "no",
           "12": "no",
-          "13": "no",
-          "14": "no",
-          "15": "first",
+          "13": "yes",
+          "14": "yes",
+          "15": "yes",
           "16": "yes",
           "17": "yes",
-          "18": "second",
+          "18": "no",
           "19": "no",
           "20": "no",
           "21": "no",
@@ -100,8 +100,8 @@
           "15": "yes",
           "16": "yes",
           "17": "yes",
-          "18": "second",
-          "19": "no",
+          "18": "yes",
+          "19": "second",
           "20": "no",
           "21": "no",
           "22": "no",
@@ -125,7 +125,7 @@
           "14": "no",
           "15": "no",
           "16": "no",
-          "17": "first",
+          "17": "no",
           "18": "yes",
           "19": "yes",
           "20": "yes",
@@ -150,9 +150,9 @@
           "13": "no",
           "14": "no",
           "15": "no",
-          "16": "no",
-          "17": "no",
-          "18": "no",
+          "16": "yes",
+          "17": "yes",
+          "18": "yes",
           "19": "yes",
           "20": "yes",
           "21": "yes",
@@ -182,7 +182,7 @@
           "19": "yes",
           "20": "yes",
           "21": "yes",
-          "22": "no",
+          "22": "second",
           "23": "no",
           "24": "no"
         },
@@ -232,7 +232,7 @@
           "17": "no",
           "18": "no",
           "19": "no",
-          "20": "no",
+          "20": "yes",
           "21": "yes",
           "22": "yes",
           "23": "yes",
@@ -318,7 +318,7 @@
         }
       }
     },
-    "update": "18.12.2026 08:47",
+    "update": "18.12.2026 18:03",
     "today": 1797544800
   },
   "preset": {
@@ -2695,33 +2695,33 @@
         }
       }
     },
-    "updateFact": "18.12.2026 08:47"
+    "updateFact": "18.12.2026 18:03"
   },
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-18T09:42:29.935Z",
-    "attempt": 296
+    "at": "2026-12-18T16:17:53.596Z",
+    "attempt": 297
   },
   "meta": {
     "schemaVersion": "1.0.0",
-    "contentHash": "2eaf72dd8faaa9a5a7a41759393811fd3e397a57b627cf440ae9715702129bf8"
+    "contentHash": "cf0a8612bb1d99bd9c2e73829d7a6f0c9655723ae6f5c6bb3138f3410690241d"
   },
   "regionAffiliation": null,
   "scheduleAvailability": {
     "status": "available",
     "reason": null,
-    "checkedAt": "2026-12-18T09:42:29.988Z",
+    "checkedAt": "2026-12-18T16:17:53.666Z",
     "usingPrevious": false,
-    "lastSuccessfulFetchAt": "2026-12-18T09:42:29.936Z",
-    "sourceUpdate": "18.12.2026 08:47"
+    "lastSuccessfulFetchAt": "2026-12-18T16:17:53.596Z",
+    "sourceUpdate": "18.12.2026 18:03"
   },
   "regionalNotice": {
     "status": "available",
     "text": "Шановні клієнти! Ми проводимо технічні роботи, деякі сервіси тимчасово недоступні. Повідомляйте про відсутність світла в чат-боті Viber або Telegram",
-    "checkedAt": "2026-12-18T09:42:29.850Z",
+    "checkedAt": "2026-12-18T16:17:53.475Z",
     "sourceUrl": "https://www.dtek-krem.com.ua/ua/shutdowns",
     "emergency": {
       "status": "not_reported",
