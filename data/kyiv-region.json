@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv-region",
-  "lastUpdated": "2026-12-19T17:42:43.301Z",
+  "lastUpdated": "2026-12-19T21:24:38.900Z",
   "fact": {
     "data": {
       "1797631200": {
@@ -208,8 +208,8 @@
           "19": "yes",
           "20": "second",
           "21": "no",
-          "22": "no",
-          "23": "first",
+          "22": "first",
+          "23": "yes",
           "24": "yes"
         },
         "GPV5.1": {
@@ -313,8 +313,8 @@
           "20": "yes",
           "21": "yes",
           "22": "yes",
-          "23": "no",
-          "24": "no"
+          "23": "yes",
+          "24": "yes"
         }
       },
       "1797717600": {
@@ -495,7 +495,7 @@
           "18": "no",
           "19": "no",
           "20": "no",
-          "21": "first",
+          "21": "yes",
           "22": "yes",
           "23": "yes",
           "24": "yes"
@@ -521,7 +521,7 @@
           "18": "no",
           "19": "no",
           "20": "no",
-          "21": "yes",
+          "21": "first",
           "22": "yes",
           "23": "yes",
           "24": "yes"
@@ -632,7 +632,7 @@
         }
       }
     },
-    "update": "19.12.2026 19:41",
+    "update": "19.12.2026 21:42",
     "today": 1797631200
   },
   "preset": {
@@ -3009,33 +3009,33 @@
         }
       }
     },
-    "updateFact": "19.12.2026 19:41"
+    "updateFact": "19.12.2026 21:42"
   },
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-19T17:42:43.300Z",
-    "attempt": 302
+    "at": "2026-12-19T21:24:38.900Z",
+    "attempt": 303
   },
   "meta": {
     "schemaVersion": "1.0.0",
-    "contentHash": "e4457523aa57aa1c2174f1cc4eaa75af8fe5f7549902f4149e7be6730eeb792a"
+    "contentHash": "34e5bade43ad0a2e4118ad2a1ee078ed455e9c8922613f491b0bda1a93290f9e"
   },
   "regionAffiliation": null,
   "scheduleAvailability": {
     "status": "available",
     "reason": null,
-    "checkedAt": "2026-12-19T17:42:43.359Z",
+    "checkedAt": "2026-12-19T21:24:38.977Z",
     "usingPrevious": false,
-    "lastSuccessfulFetchAt": "2026-12-19T17:42:43.301Z",
-    "sourceUpdate": "19.12.2026 19:41"
+    "lastSuccessfulFetchAt": "2026-12-19T21:24:38.900Z",
+    "sourceUpdate": "19.12.2026 21:42"
   },
   "regionalNotice": {
     "status": "available",
     "text": "Шановні клієнти! Ми проводимо технічні роботи, деякі сервіси тимчасово недоступні. Повідомляйте про відсутність світла в чат-боті Viber або Telegram",
-    "checkedAt": "2026-12-19T17:42:43.200Z",
+    "checkedAt": "2026-12-19T21:24:38.780Z",
     "sourceUrl": "https://www.dtek-krem.com.ua/ua/shutdowns",
     "emergency": {
       "status": "not_reported",
