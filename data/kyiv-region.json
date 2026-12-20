@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv-region",
-  "lastUpdated": "2026-12-20T01:02:08.113Z",
+  "lastUpdated": "2026-12-20T06:26:31.729Z",
   "fact": {
     "data": {
       "1797717600": {
@@ -115,7 +115,7 @@
           "4": "yes",
           "5": "yes",
           "6": "yes",
-          "7": "no",
+          "7": "yes",
           "8": "no",
           "9": "no",
           "10": "yes",
@@ -141,7 +141,7 @@
           "4": "yes",
           "5": "yes",
           "6": "yes",
-          "7": "no",
+          "7": "yes",
           "8": "no",
           "9": "no",
           "10": "yes",
@@ -318,7 +318,7 @@
         }
       }
     },
-    "update": "20.12.2026 00:47",
+    "update": "20.12.2026 05:52",
     "today": 1797717600
   },
   "preset": {
@@ -2695,33 +2695,33 @@
         }
       }
     },
-    "updateFact": "20.12.2026 00:47"
+    "updateFact": "20.12.2026 05:52"
   },
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-20T01:02:08.113Z",
-    "attempt": 304
+    "at": "2026-12-20T06:26:31.729Z",
+    "attempt": 305
   },
   "meta": {
     "schemaVersion": "1.0.0",
-    "contentHash": "0bcee9543f52707ee2fcc6c1be1b10cd656ec98be0df386713b1dea7db05dce3"
+    "contentHash": "3abd0de0fa2437f2140154027d107d10fa316043a7829fe208f7eda6daf11c62"
   },
   "regionAffiliation": null,
   "scheduleAvailability": {
     "status": "available",
     "reason": null,
-    "checkedAt": "2026-12-20T01:02:08.193Z",
+    "checkedAt": "2026-12-20T06:26:31.818Z",
     "usingPrevious": false,
-    "lastSuccessfulFetchAt": "2026-12-20T01:02:08.113Z",
-    "sourceUpdate": "20.12.2026 00:47"
+    "lastSuccessfulFetchAt": "2026-12-20T06:26:31.729Z",
+    "sourceUpdate": "20.12.2026 05:52"
   },
   "regionalNotice": {
     "status": "available",
     "text": "Шановні клієнти! Ми проводимо технічні роботи, деякі сервіси тимчасово недоступні. Повідомляйте про відсутність світла в чат-боті Viber або Telegram",
-    "checkedAt": "2026-12-20T01:02:07.980Z",
+    "checkedAt": "2026-12-20T06:26:31.591Z",
     "sourceUrl": "https://www.dtek-krem.com.ua/ua/shutdowns",
     "emergency": {
       "status": "not_reported",
