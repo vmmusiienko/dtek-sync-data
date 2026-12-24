@@ -1,6 +1,6 @@
 {
   "regionId": "kyiv-region",
-  "lastUpdated": "2026-12-23T23:02:01.008Z",
+  "lastUpdated": "2026-12-24T03:20:38.606Z",
   "fact": {
     "data": {
       "1798063200": {
@@ -2702,8 +2702,8 @@
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-23T23:02:01.008Z",
-    "attempt": 319
+    "at": "2026-12-24T03:20:38.606Z",
+    "attempt": 320
   },
   "meta": {
     "schemaVersion": "1.0.0",
@@ -2713,15 +2713,15 @@
   "scheduleAvailability": {
     "status": "available",
     "reason": null,
-    "checkedAt": "2026-12-23T23:02:01.096Z",
+    "checkedAt": "2026-12-24T03:20:38.675Z",
     "usingPrevious": false,
-    "lastSuccessfulFetchAt": "2026-12-23T23:02:01.008Z",
+    "lastSuccessfulFetchAt": "2026-12-24T03:20:38.606Z",
     "sourceUpdate": "23.12.2026 21:17"
   },
   "regionalNotice": {
     "status": "available",
     "text": "Шановні клієнти! Ми проводимо технічні роботи, деякі сервіси тимчасово недоступні. Повідомляйте про відсутність світла в чат-боті Viber або Telegram",
-    "checkedAt": "2026-12-23T23:02:00.868Z",
+    "checkedAt": "2026-12-24T03:20:38.491Z",
     "sourceUrl": "https://www.dtek-krem.com.ua/ua/shutdowns",
     "emergency": {
       "status": "not_reported",
