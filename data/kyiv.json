@@ -13990,12 +13990,12 @@
     "updateFact": "29.12.2026 00:10"
   },
   "lastUpdateStatus": {
-    "status": "parsed",
-    "ok": true,
-    "code": 200,
-    "message": null,
-    "at": "2026-12-29T02:28:15.542Z",
-    "attempt": 338
+    "status": "unavailable",
+    "ok": false,
+    "code": 422,
+    "message": "collection_failed",
+    "at": "2026-12-29T11:08:10.776Z",
+    "attempt": 339
   },
   "meta": {
     "schemaVersion": "1.0.0",
@@ -14003,22 +14003,22 @@
   },
   "regionAffiliation": null,
   "scheduleAvailability": {
-    "status": "available",
-    "reason": null,
-    "checkedAt": "2026-12-29T02:28:15.576Z",
-    "usingPrevious": false,
+    "status": "unavailable",
+    "reason": "collection_failed",
+    "checkedAt": "2026-12-29T11:08:10.776Z",
+    "usingPrevious": true,
     "lastSuccessfulFetchAt": "2026-12-29T02:28:15.542Z",
     "sourceUpdate": "29.12.2026 00:10"
   },
   "regionalNotice": {
-    "status": "available",
-    "text": "Шановні клієнти! За наказом НЕК Укренерго введені екстрені відключення електроенергії. Графіки відключень при цьому не діють. Будь ласка, розумно споживайте електроенергію, щоб допомогти стабілізувати енергосистему.",
-    "checkedAt": "2026-12-29T02:28:11.751Z",
+    "status": "unknown",
+    "text": null,
+    "checkedAt": "2026-12-29T11:08:10.776Z",
     "sourceUrl": "https://www.dtek-kem.com.ua/ua/shutdowns",
     "emergency": {
       "status": "unknown",
       "scope": "unspecified",
-      "evidence": []
+      "evidence": null
     }
   },
   "addressOutages": []
