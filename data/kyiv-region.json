@@ -2702,8 +2702,8 @@
     "ok": false,
     "code": 422,
     "message": "collection_failed",
-    "at": "2027-01-01T17:30:01.210Z",
-    "attempt": 350
+    "at": "2027-01-01T23:44:32.370Z",
+    "attempt": 351
   },
   "meta": {
     "schemaVersion": "1.0.0",
@@ -2713,7 +2713,7 @@
   "scheduleAvailability": {
     "status": "unavailable",
     "reason": "collection_failed",
-    "checkedAt": "2027-01-01T17:30:01.210Z",
+    "checkedAt": "2027-01-01T23:44:32.370Z",
     "usingPrevious": true,
     "lastSuccessfulFetchAt": "2026-12-29T02:28:15.507Z",
     "sourceUpdate": "29.12.2026 00:56"
@@ -2721,7 +2721,7 @@
   "regionalNotice": {
     "status": "unknown",
     "text": null,
-    "checkedAt": "2027-01-01T17:30:01.210Z",
+    "checkedAt": "2027-01-01T23:44:32.370Z",
     "sourceUrl": "https://www.dtek-krem.com.ua/ua/shutdowns",
     "emergency": {
       "status": "unknown",
